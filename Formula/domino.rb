@@ -2,9 +2,9 @@ class Domino < Formula
   desc "Command-line proxy management and independent deployment"
   homepage "https://github.com/KJaebye/domino"
   license "GPL-3.0-only"
-  url "https://github.com/KJaebye/domino/releases/download/v2.0.1/domino-runtime-2.0.1.tar.gz"
-  version "2.0.1"
-  sha256 "c121a47369c4d75d1a387b975269fc147ff7d483a89fd764be04aa363788286b"
+  url "https://github.com/KJaebye/domino/releases/download/v2.0.2/domino-runtime-2.0.2.tar.gz"
+  version "2.0.2"
+  sha256 "d8b991d494f4bf6e5490f1a5d13135d142d6cff8aad4b61c2ba0a6e81a24f18a"
 
   def install
     libexec.install "cli", "bin"
